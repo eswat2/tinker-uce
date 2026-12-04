@@ -49,8 +49,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.2)
       proto-tailwindcss-clrs:
-        specifier: 0.0.590
-        version: 0.0.590
+        specifier: 0.0.591
+        version: 0.0.591
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -447,8 +447,8 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  baseline-browser-mapping@2.11.41:
-    resolution: {integrity: sha512-yjL/sZCpbpL0ocwmrUe1YFUelyMcifcByF4UYCBDyubFXQRs3lUjo9VoPKdjoFFhmzLAAGNJb1GBBCQJ6B4eyg==}
+  baseline-browser-mapping@2.11.42:
+    resolution: {integrity: sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -567,8 +567,8 @@ packages:
   easing-functions@1.3.0:
     resolution: {integrity: sha512-uA6jSE900PXdjQ5TYOcHgqS26lbe7kr5gUQvufQ5clmjqQN5GiSIzK9bbL0kT18iWw7ymHEVXiUkmIe1Shb2bA==}
 
-  electron-to-chromium@1.5.497:
-    resolution: {integrity: sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==}
+  electron-to-chromium@1.5.499:
+    resolution: {integrity: sha512-KL/e9LV9Mob963lR3AGbdrOT5YhPpCLu/0cnZe0MQrFxo7mwOyLxNab48rqRNxSF9U4UAZnz/uzlhwP8dGGv7g==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -843,8 +843,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.590:
-    resolution: {integrity: sha512-m/DZzcPkQiUDgLZfvdBgqc6DHNDjFAfYhAKpdIr9d+GXBNlrdRXNvRUDKuIFPLuLoPB30b95DbdrI2IHm7JfdQ==}
+  proto-tailwindcss-clrs@0.0.591:
+    resolution: {integrity: sha512-WabFx4poWOEPX+kh2zFcqtktRqeZgEPZwJXD8njFJiWVnyi4OtN6YRm+VnE/pCk2kCe7SiBpjEmnFIeqLe6RBw==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -1362,7 +1362,7 @@ snapshots:
       postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  baseline-browser-mapping@2.11.41: {}
+  baseline-browser-mapping@2.11.42: {}
 
   between.js@0.1.2-fix.2:
     dependencies:
@@ -1376,9 +1376,9 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.41
+      baseline-browser-mapping: 2.11.42
       caniuse-lite: 1.0.30001829
-      electron-to-chromium: 1.5.497
+      electron-to-chromium: 1.5.499
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -1543,7 +1543,7 @@ snapshots:
 
   easing-functions@1.3.0: {}
 
-  electron-to-chromium@1.5.497: {}
+  electron-to-chromium@1.5.499: {}
 
   emoji-regex@10.6.0: {}
 
@@ -1686,7 +1686,7 @@ snapshots:
 
   prettier@3.10.2: {}
 
-  proto-tailwindcss-clrs@0.0.590: {}
+  proto-tailwindcss-clrs@0.0.591: {}
 
   quansync@1.0.0: {}
 
